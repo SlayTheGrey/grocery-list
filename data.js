@@ -525,6 +525,11 @@ window.WEEK = {
  },
  "replies": [
   {
+   "id": "r-2026-11-15-workdays",
+   "ts": 1794782207322,
+   "text": "Got it! No cooking Tue, Thu or Sat for 11/16–11/22. I'll plan leftovers on those nights and put the cooking on your off days."
+  },
+  {
    "id": "week4-v60-2026-11-09",
    "ts": 1794249360000,
    "text": "List rebuilt (v60): dropped celery, avocados, dill chips, almonds, and Sunkist. A&W is two 2 L Diet Root Beer bottles; Pepsi Zero is a 12-can pack (est. price — check shelf). Prices refreshed from today’s check. Work days Tue/Thu/Fri stay no-cook."
