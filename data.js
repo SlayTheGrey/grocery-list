@@ -3,7 +3,7 @@ window.WEEK = {
  "weekId": "2026-11-16",
  "title": "Weekly Grocery List",
  "dates": "Nov 16 – 22, 2026",
- "priceNote": "Prices are being refreshed today. Figures shown are from the 2026-11-09 check or earlier stored data and may change. Pepsi Zero Sugar 12 oz can 12-pack $7.48 is estimated — check shelf in store. Kinder’s taco seasoning and Pace Chunky Salsa 64 oz do not have a stored price yet. A&W Diet Root Beer is 3×2 L bottles ($1.97 each, last check). Planned total with tax $157.83 on priced items only. Pork rinds: Baken-Ets is often out of stock at Zebulon — grab another brand.",
+ "priceNote": "Prices checked Nov 16, 2026 at Walmart Zebulon. Pepsi Zero Sugar 12 oz can 12-pack $7.48 is estimated — check shelf in store. A&W Diet Root Beer is 3×2 L bottles ($1.97 each). Pork rinds are Great Value Original 5 oz (Baken-Ets out of stock at Zebulon). Planned total with tax $163.35.",
  "foodTaxRate": 0.02,
  "sodaTaxRate": 0.0725,
  "discount": 0,
@@ -151,7 +151,7 @@ window.WEEK = {
       "slow-cooker-fiesta-queso-beef",
       "cinnamon-cream-cheese-mug-cakes"
      ],
-     "price": 1.34
+     "price": 1.29
     },
     {
      "name": "GV large eggs, 18 ct",
@@ -184,8 +184,8 @@ window.WEEK = {
     {
      "name": "GV raw peeled shrimp, 2 lb (frozen)",
      "qty": 1,
-     "url": "https://www.walmart.com/search?q=Great+Value+raw+peeled+shrimp%2C+2+lb",
-     "urlType": "search",
+     "url": "https://www.walmart.com/ip/Great-Value-Frozen-Raw-Large-Peeled-Deveined-Tail-off-Shrimp-2-lb-31-40-Count-per-lb-Value-Bag/791288879",
+     "urlType": "product",
      "recipes": [
       "cheesy-salsa-ranch-shrimp-skillet"
      ],
@@ -233,25 +233,25 @@ window.WEEK = {
    "name": "Sauces & Spices",
    "items": [
     {
-     "name": "Kinder's taco seasoning",
+     "name": "Kinder's Original Taco Seasoning, 0.8 oz packet",
      "qty": 1,
-     "url": "https://www.walmart.com/search?q=Kinders+taco+seasoning",
-     "urlType": "search",
+     "url": "https://www.walmart.com/ip/Kinder-s-Original-Taco-Seasoning-0-8-oz-Packet/16569168716",
+     "urlType": "product",
      "recipes": [
       "slow-cooker-fiesta-queso-beef"
      ],
-     "price": null
+     "price": 1.52
     },
     {
-     "name": "Pace Chunky Salsa, 64 oz",
+     "name": "Pace Chunky Medium Salsa, 64 oz",
      "qty": 1,
-     "url": "https://www.walmart.com/search?q=Pace+chunky+salsa+64+oz",
-     "urlType": "search",
+     "url": "https://www.walmart.com/ip/Pace-Chunky-Medium-Salsa-64-oz-Bottle/11984485",
+     "urlType": "product",
      "recipes": [
       "slow-cooker-fiesta-queso-beef",
       "cheesy-salsa-ranch-shrimp-skillet"
      ],
-     "price": null
+     "price": 6.72
     },
     {
      "name": "GV ranch dressing, 16 oz",
@@ -271,14 +271,14 @@ window.WEEK = {
    "name": "Snacks & Beverages",
    "items": [
     {
-     "name": "Pork rinds, Original (Baken-Ets often OOS at Zebulon — grab another brand)",
+     "name": "Great Value Original Fried Pork Rinds, 5 oz (Baken-Ets OOS at Zebulon)",
      "qty": 2,
-     "url": "https://www.walmart.com/ip/Baken-Ets-Traditional-Flavor-Chicharrones-Fried-Pork-Skins-Snacks-1-2-oz-serving-size-4-Ounce-Bag-Single-Pack/10900098",
+     "url": "https://www.walmart.com/ip/3-pack-Great-Value-Original-Chicharrones-Fried-Pork-Rinds-5-oz-Bag/14812715564",
      "urlType": "product",
      "recipes": [
       "cheesy-salsa-ranch-shrimp-skillet"
      ],
-     "price": 3.28
+     "price": 1.94
     },
     {
      "name": "Pepsi Zero Sugar, 12 oz cans, 12 pk (est. — check shelf in store)",
@@ -371,7 +371,7 @@ window.WEEK = {
     "1 bag (20 oz) frozen pepper & onion blend",
     "1 brick (8 oz) cream cheese, cubed",
     "1 cup taco blend cheese, ½ cup half & half, ½ cup water",
-    "About 1 cup Pace chunky salsa, 2–3 tbsp Kinder’s taco seasoning (to taste)",
+    "About 1 cup Pace chunky medium salsa, 1 packet (0.8 oz) Kinder’s taco seasoning (to taste)",
     "1–2 bags (12 oz) frozen riced cauliflower, to serve",
     "To serve: sour cream, extra salsa"
    ],
@@ -411,7 +411,7 @@ window.WEEK = {
     "The 2 lb bag frozen raw peeled shrimp, thawed and patted very dry",
     "1 bag (12 oz) frozen riced cauliflower",
     "4 oz (half brick) cream cheese, ¼ cup half & half, ½ cup taco blend cheese",
-    "⅓ cup Pace salsa, 2 tbsp ranch, 1 tbsp butter",
+    "⅓ cup Pace chunky medium salsa, 2 tbsp ranch, 1 tbsp butter",
     "½ tsp garlic powder, ½ tsp paprika, salt, pepper",
     "Optional: crushed pork rinds on top, squeeze of bottled lime juice"
    ],
@@ -548,9 +548,9 @@ window.WEEK = {
  },
  "replies": [
   {
-   "id": "week5-v62-2026-11-16",
-   "ts": 1794837360000,
-   "text": "New week is up (Nov 16–22): Mon chicken bacon ranch casserole (thighs are shredded into it), Wed slow-cooker fiesta queso beef (covers Thu), Fri cheesy salsa-ranch shrimp skillet (covers Sat), Sun sheet-pan broccoli cheddar bacon egg bake. Work days Tue/Thu/Sat are no-cook. Prices are being refreshed today."
+   "id": "week5-v63-2026-11-16",
+   "ts": 1794837840000,
+   "text": "Prices updated from today’s Zebulon check. Kinder’s taco seasoning (0.8 oz packet) and Pace medium chunky salsa (64 oz) are on the list; pork rinds are Great Value 5 oz (Baken-Ets was out of stock). Pepsi Zero 12-can pack is still an estimated price — check the shelf. Work days Tue/Thu/Sat stay no-cook."
   }
  ],
  "shoppingDayLunches": {
