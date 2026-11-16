@@ -3,7 +3,7 @@ window.WEEK = {
  "weekId": "2026-11-16",
  "title": "Weekly Grocery List",
  "dates": "Nov 16 – 22, 2026",
- "priceNote": "Prices checked Nov 16, 2026 at Walmart Zebulon. Pepsi Zero Sugar 12 oz can 12-pack $7.48 is estimated — check shelf in store. A&W Diet Root Beer is 3×2 L bottles ($1.97 each). Pork rinds are Great Value Original 5 oz (Baken-Ets out of stock at Zebulon). Planned total with tax $163.35.",
+ "priceNote": "Prices checked Nov 16, 2026 at Walmart Zebulon. Pepsi Zero Sugar 12 oz can 12-pack $7.48 is estimated — check shelf in store. A&W Diet Root Beer is 3×2 L bottles ($1.97 each). Pork rinds are Great Value Original 5 oz (Baken-Ets out of stock at Zebulon). Planned total with tax about $174.84 (Sunday dinner swapped Nov 16).",
  "foodTaxRate": 0.02,
  "sodaTaxRate": 0.0725,
  "discount": 0,
@@ -44,7 +44,7 @@ window.WEEK = {
      "urlType": "product",
      "recipes": [
       "chicken-bacon-ranch-casserole",
-      "sheet-pan-broccoli-cheddar-bacon-egg-bake"
+      "broccoli-cheddar-bacon-chicken-skillet"
      ],
      "price": 5.97
     },
@@ -61,10 +61,12 @@ window.WEEK = {
     },
     {
      "name": "Great Value Chunk Chicken Breast in Water, 12.5 oz cans, 4 pack",
-     "qty": 1,
+     "qty": 2,
      "url": "https://www.walmart.com/ip/Great-Value-Chunk-Chicken-Breast-12-5-Ounce-Can-4-Pack/49914752",
      "urlType": "product",
-     "recipes": [],
+     "recipes": [
+      "broccoli-cheddar-bacon-chicken-skillet"
+     ],
      "price": 9.97,
      "aisle": "A7"
     }
@@ -92,7 +94,7 @@ window.WEEK = {
      "url": "https://www.walmart.com/ip/seort/15077514",
      "urlType": "product",
      "recipes": [
-      "sheet-pan-broccoli-cheddar-bacon-egg-bake"
+      "broccoli-cheddar-bacon-chicken-skillet"
      ],
      "price": 1.5,
      "aisle": "A34"
@@ -136,20 +138,21 @@ window.WEEK = {
      "recipes": [
       "slow-cooker-fiesta-queso-beef",
       "cheesy-salsa-ranch-shrimp-skillet",
-      "sheet-pan-broccoli-cheddar-bacon-egg-bake"
+      "broccoli-cheddar-bacon-chicken-skillet"
      ],
      "price": 4.98,
      "aisle": "A33"
     },
     {
      "name": "GV cream cheese brick, 8 oz",
-     "qty": 3,
+     "qty": 4,
      "url": "https://www.walmart.com/ip/Great-Value-Cream-Cheese-Brick-8-oz-Refrigerated/10452429",
      "urlType": "product",
      "recipes": [
       "chicken-bacon-ranch-casserole",
       "slow-cooker-fiesta-queso-beef",
-      "cinnamon-cream-cheese-mug-cakes"
+      "cinnamon-cream-cheese-mug-cakes",
+      "broccoli-cheddar-bacon-chicken-skillet"
      ],
      "price": 1.29
     },
@@ -159,7 +162,6 @@ window.WEEK = {
      "url": "https://www.walmart.com/ip/seort/172844767",
      "urlType": "product",
      "recipes": [
-      "sheet-pan-broccoli-cheddar-bacon-egg-bake",
       "cinnamon-cream-cheese-mug-cakes"
      ],
      "price": 2.47,
@@ -198,7 +200,7 @@ window.WEEK = {
      "url": "https://www.walmart.com/ip/Great-Value-Broccoli-Florets-32-oz-Bag-Frozen/745725724",
      "urlType": "product",
      "recipes": [
-      "sheet-pan-broccoli-cheddar-bacon-egg-bake"
+      "broccoli-cheddar-bacon-chicken-skillet"
      ],
      "price": 2.88,
      "aisle": "A30"
@@ -443,25 +445,26 @@ window.WEEK = {
    "day": "Sat"
   },
   {
-   "id": "sheet-pan-broccoli-cheddar-bacon-egg-bake",
-   "title": "Sun: Sheet-Pan Broccoli Cheddar Bacon Egg Bake",
-   "meta": "Serves: 2 + leftover breakfasts · Active: 15 min · Total: 40 min · Net carbs/serving: ~4 g (estimate) · Protein/serving: ~28 g",
+   "id": "broccoli-cheddar-bacon-chicken-skillet",
+   "title": "Sun: Broccoli Cheddar Bacon Chicken Skillet",
+   "meta": "Serves: 2 + leftovers · Active: 25 min · Total: ~30 min · Net carbs/serving: ~5 g (estimate) · Protein/serving: ~45 g",
    "ingredients": [
-    "10 eggs",
-    "½ cup half & half",
-    "Remaining thick-cut bacon (about half the pack), cooked and crumbled",
+    "3 cans (12.5 oz each) GV chunk chicken breast, drained well",
+    "Remaining thick-cut bacon (about half the pack), chopped",
     "½ bag (16 oz) frozen broccoli florets, thawed and patted dry",
-    "6–8 sharp cheddar slices, chopped (about 6 oz)",
-    "½ tsp salt, ¼ tsp pepper, ½ tsp garlic powder, butter or oil for the pan"
+    "1 brick (8 oz) cream cheese, cubed",
+    "½ cup half & half, ¼ cup water",
+    "6–8 sharp cheddar slices, torn (about 6 oz)",
+    "½ tsp garlic powder, ½ tsp onion powder, salt, pepper"
    ],
    "steps": [
-    "Heat oven to 375°F. Grease a sheet pan or 9×13 dish.",
-    "If the bacon isn’t already cooked, bake it 15–18 min at 400°F; crumble.",
-    "Scatter broccoli and bacon in the pan. Whisk eggs, half & half, salt, pepper and garlic powder; pour over. Sprinkle the cheddar on top.",
-    "Bake 22–28 min until the center is just set (160°F). Rest 5 min. Leftovers make easy Monday breakfasts."
+    "Cook the chopped bacon in a large skillet over medium heat 8–10 min until crisp. Remove; leave about 1 tbsp fat.",
+    "Add broccoli to the skillet; cook 5–6 min until hot and lightly browned. Season with garlic powder, onion powder, salt and pepper.",
+    "Lower heat. Add cream cheese, half & half and water; stir until smooth, 2–3 min. Stir in the cheddar until melted.",
+    "Fold in the drained chicken and most of the bacon; heat through until 165°F. Top with the rest of the bacon. Pack leftovers within 2 hr."
    ],
    "notes": [
-    "Eggs, frozen broccoli and remaining bacon keep well, so this closes the week. Sheet-pan meal."
+    "Shelf-stable canned chicken, frozen broccoli and bacon keep all week, so this closes the week. One-pan, no egg bake."
    ],
    "day": "Sun"
   },
@@ -551,6 +554,12 @@ window.WEEK = {
    "id": "week5-v63-2026-11-16",
    "ts": 1794837840000,
    "text": "Prices updated from today’s Zebulon check. Kinder’s taco seasoning (0.8 oz packet) and Pace medium chunky salsa (64 oz) are on the list; pork rinds are Great Value 5 oz (Baken-Ets was out of stock). Pepsi Zero 12-can pack is still an estimated price — check the shelf. Work days Tue/Thu/Sat stay no-cook."
+  },
+  {
+   "id": "recipe-edit-1794841494109",
+   "ts": 1794841494109,
+   "text": "Swapped Sunday’s egg bake for a Broccoli Cheddar Bacon Chicken Skillet (no quiche-style dishes). Added a second canned chicken 4-pack and 1 more cream cheese brick.",
+   "ref": "db58ee6f-3020-4f89-90fb-47cfdff8bd88"
   }
  ],
  "shoppingDayLunches": {
